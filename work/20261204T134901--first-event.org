@@ -1,0 +1,24 @@
+#+TITLE: First Event
+#+CATEGORY: work
+#+TARGET: clojure_cdmx_github_io ~/src/github.com/clojure-cdmx/clojure-cdmx.github.io
+
+
+* TODO Date and time for the first meetup            :clojure_cdmx_github_io:
+:PROPERTIES:
+:BRANCH:   date-and-time-for-the-first-meetup
+:BASE:     main
+:REPO:     ~/src/github.com/clojure-cdmx/clojure-cdmx.github.io
+:ID:       11332FF0-3335-4826-873B-27BD677A58A8
+:END:
+
+Date: Tue Dec 8, 2026 8pm
+
+Nubank
+Periférico Blvrd Manuel Ávila Camacho 201-Piso 9,
+Polanco, Polanco I Secc,
+Miguel Hidalgo, 11510 Ciudad de México, CDMX, Mexico
+
+The Creative Lab room on the 10th floor
+
+You will likely need to request a temporary visitor badge at the entrance, so I recommend bringing an ID and arriving a few minutes early.
+
